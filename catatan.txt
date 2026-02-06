@@ -1,1 +1,2 @@
 "latihan git" 
+"sedang mencoba git" 
